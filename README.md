@@ -27,7 +27,8 @@ python app.py
 
 4. Open http://127.0.0.1:5000 in your browser.
 5. # output images-
-6. <img width="1920" height="1017" alt="image" src="https://github.com/user-attachments/assets/614b6913-cb15-4cf0-ad9a-ab8e4f05e8e7" />
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/d264d636-8322-4702-9964-43a7c44e390b" />
+
 
 
 Notes
